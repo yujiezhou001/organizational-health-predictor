@@ -1,0 +1,19 @@
+[project]
+name = "organizational-health-predictor"
+version = "0.1.0"
+description = "Predict which teams have an unhealthy workplace, and which friction to fix first"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "numpy>=2.5.5",
+    "pandas>=3.1.2",
+    "scikit-learn>=1.10.0",
+]
+
+[dependency-groups]
+dev = [
+    "ipykernel>=7.4.0",
+    "matplotlib>=3.11.2",
+    "openpyxl>=3.1.5",
+    "seaborn>=0.13.2",
+]
