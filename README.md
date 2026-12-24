@@ -1,6 +1,6 @@
 # Organizational Health Predictor
 
-Predicts whether the workplace is healthy or not from an organizational level via professional survey about how work gets done, and shows which friction to fix first.
+Predicts whether each team in an organization has a healthy workplace or not, using an employee survey about how work gets done, and shows which friction to fix first.
 
 > Educational project. It looks at teams, never at individual employees.
 
