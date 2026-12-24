@@ -1,0 +1,206 @@
+question,text
+Q01,"I have the tools, technology and equipment I need to do my job."
+Q02,"During meetings in my work unit, I feel free to use the official language of my choice."
+Q03,"When I prepare written materials, including emails, I feel free to use the official language of my choice."
+Q04,"My physical environment (e.g., office, workspace) is suitable for my job requirements."
+Q05,I get the training I need to do my job.
+Q06,"I have the information, training and equipment I need to ensure my health and safety at work."
+Q07,I have support at work to balance my work and personal life.
+Q08,I get a sense of satisfaction from my work.
+Q09,I receive meaningful recognition for work well done.
+Q10,I have clear work objectives.
+Q11,I know how my work contributes to the achievement of my department's or agency's goals.
+Q12,"Overall, I feel valued at work."
+Q13,I am proud of the work that I do.
+Q14,I have opportunities to provide input into decisions that affect my work.
+Q15,I am encouraged to be innovative or to take initiative in my work.
+Q16,I have support at work to provide a high level of service.
+Q17,"Overall, I like my job."
+Q18,I can complete my assigned workload during my regular working hours.
+Q19a,I feel that the quality of my work suffers because of... constantly changing priorities.
+Q19b,I feel that the quality of my work suffers because of... too many approval stages.
+Q19c,I feel that the quality of my work suffers because of... unreasonable deadlines.
+Q19d,"I feel that the quality of my work suffers because of... having to do the same or more work, but with fewer resources."
+Q19e,I feel that the quality of my work suffers because of... high staff turnover.
+Q19f,I feel that the quality of my work suffers because of... overly complicated or unnecessary business processes.
+Q19g,I feel that the quality of my work suffers because of... unreliable technology.
+Q20,I am satisfied with how interpersonal issues are resolved in my work unit.
+Q21,"In my work unit, every individual is accepted as an equal member of the team."
+Q22,"In my work unit, individuals behave in a respectful manner."
+Q23,The people I work with value my ideas and opinions.
+Q24,"In my work unit, I would feel safe to speak about racism in the workplace without fear of reprisal or negative impact on my career."
+Q25,"In my work unit, I would feel safe to speak about racism in the workplace without negative impact on my mental health."
+Q26,My immediate supervisor encourages me to work collaboratively with others outside of my work unit.
+Q27,I receive useful feedback from my immediate supervisor on my job performance.
+Q28,I feel that my immediate supervisor supports my career goals.
+Q29,My immediate supervisor keeps me informed about the issues affecting my work.
+Q30,"My immediate supervisor supports the use of flexible work hours (e.g., varying the start and end times of the workday)."
+Q31,I am satisfied with the quality of supervision I receive.
+Q32,"When I communicate with my immediate supervisor, I feel free to use the official language of my choice."
+Q33,Senior managers in my department or agency lead by example in ethical behaviour.
+Q34,I have confidence in the senior management of my department or agency.
+Q35,Senior management in my department or agency makes effective and timely decisions.
+Q36,Essential information flows effectively from senior management to staff.
+Q37,Senior managers in my department or agency use both official languages in their interactions with employees.
+Q38,"My department or agency does a good job of communicating its vision, mission and goals."
+Q39,I feel that change is managed well in my department or agency.
+Q40,"If I am faced with an ethical dilemma or a conflict between values in the workplace, I know where I can go for help in resolving the situation."
+Q41,My department or agency does a good job of promoting values and ethics in the workplace.
+Q42,"I feel I can initiate a formal recourse process (e.g., grievance, complaint, appeal) without fear of reprisal."
+Q43,My department or agency does a good job of supporting employee career development.
+Q44a,To what extent have the following adversely affected your career progress in the federal public service over the last 12 months? Conflict between my work obligations and my family or personal obligations
+Q44b,To what extent have the following adversely affected your career progress in the federal public service over the last 12 months? Lack of access to language training in my second official language
+Q44c,To what extent have the following adversely affected your career progress in the federal public service over the last 12 months? Discrimination
+Q44d,To what extent have the following adversely affected your career progress in the federal public service over the last 12 months? Accessibility issues
+Q44e,To what extent have the following adversely affected your career progress in the federal public service over the last 12 months? Accommodation issues
+Q45,"I believe I have opportunities for promotion within my department or agency, given my education, skills and experience."
+Q46,I feel I would be supported by my department or agency if I proposed a new idea.
+Q47,"I think that my department or agency respects individual differences (e.g., culture, work styles, ideas, abilities)."
+Q48,My department or agency implements activities and practices that support a diverse workforce.
+Q49,My department or agency implements initiatives that promote anti-racism in the workplace.
+Q50,"I would feel comfortable sharing concerns about racism in the workplace with a person of authority (e.g., immediate supervisor, senior manager, ombudsperson, human resources advisor)."
+Q51,I feel that racism in my department or agency has had an adverse or negative impact on my mental health.
+Q52,"I feel that the Call to Action on Anti-Racism, Equity and Inclusion has had a positive impact in my department or agency, since it launched in January 2021."
+Q53,"Overall, my department or agency treats me with respect."
+Q54,I would recommend my department or agency as a great place to work.
+Q55,I am satisfied with my department or agency.
+Q56,"I would prefer to remain with my department or agency, even if a comparable job was available elsewhere in the federal public service."
+Q58,"Having carefully read the definition of harassment above, have you been the victim of harassment on the job in the past 12 months?"
+Q59a,From whom did you experience harassment on the job? ...Co-workers
+Q59b,From whom did you experience harassment on the job? …Individuals with authority over me
+Q59c,From whom did you experience harassment on the job? …Individuals working for me
+Q59d,"From whom did you experience harassment on the job? …Individuals for whom I have a custodial responsibility (e.g., inmates, offenders, patients, detainees)"
+Q59e,From whom did you experience harassment on the job? …Individuals from other departments or agencies
+Q59f,From whom did you experience harassment on the job? …Members of the public (individuals or organizations)
+Q59g,From whom did you experience harassment on the job? …Other
+Q60a,Please indicate the nature of the harassment you experienced. ...Aggressive behaviour
+Q60b,Please indicate the nature of the harassment you experienced. ...Excessive control
+Q60c,Please indicate the nature of the harassment you experienced. ...Being excluded or being ignored
+Q60d,Please indicate the nature of the harassment you experienced. ...Humiliation
+Q60e,Please indicate the nature of the harassment you experienced. ...Interference with work or withholding resources
+Q60f,Please indicate the nature of the harassment you experienced. ...Offensive remark
+Q60g,Please indicate the nature of the harassment you experienced. ...Personal attack
+Q60h,Please indicate the nature of the harassment you experienced. ...Physical violence
+Q60i,Please indicate the nature of the harassment you experienced. ...Sexual comment or gesture
+Q60j,Please indicate the nature of the harassment you experienced. ...Threat
+Q60k,Please indicate the nature of the harassment you experienced. ...Unfair treatment
+Q60l,Please indicate the nature of the harassment you experienced. ...Yelling or shouting
+Q60m,Please indicate the nature of the harassment you experienced. ...Other
+Q61a,What action(s) did you take to address the harassment you experienced? …I discussed the matter with my supervisor or a senior manager.
+Q61b,What action(s) did you take to address the harassment you experienced? …I discussed the matter with the person(s) from whom I experienced the harassment.
+Q61c,What action(s) did you take to address the harassment you experienced? ...I contacted a human resources advisor in my department or agency.
+Q61d,What action(s) did you take to address the harassment you experienced? ...I contacted my union representative.
+Q61e,What action(s) did you take to address the harassment you experienced? ...I used an informal conflict resolution process.
+Q61f,What action(s) did you take to address the harassment you experienced? ...I filed a grievance or formal complaint.
+Q61g,What action(s) did you take to address the harassment you experienced? ...I resolved the matter informally on my own.
+Q61h,What action(s) did you take to address the harassment you experienced? ...Other
+Q61i,What action(s) did you take to address the harassment you experienced? ...I took no action.
+Q62a,Why did you not file a grievance or formal complaint about the harassment you experienced? ...The issue was resolved.
+Q62b,Why did you not file a grievance or formal complaint about the harassment you experienced? ...I did not think the incident was serious enough.
+Q62c,Why did you not file a grievance or formal complaint about the harassment you experienced? ...The behaviour stopped.
+Q62d,Why did you not file a grievance or formal complaint about the harassment you experienced? ...The individual apologized.
+Q62e,Why did you not file a grievance or formal complaint about the harassment you experienced? ...Management intervened.
+Q62f,Why did you not file a grievance or formal complaint about the harassment you experienced? ...The individual left or changed jobs.
+Q62g,Why did you not file a grievance or formal complaint about the harassment you experienced? ...I changed jobs.
+Q62h,"Why did you not file a grievance or formal complaint about the harassment you experienced? ...I did not know what to do, where to go or whom to ask."
+Q62i,Why did you not file a grievance or formal complaint about the harassment you experienced? ...I was too distraught.
+Q62j,"Why did you not file a grievance or formal complaint about the harassment you experienced? ...I had concerns about the formal complaint process (e.g., confidentiality, how long it would take)."
+Q62k,Why did you not file a grievance or formal complaint about the harassment you experienced? ...I was advised against filing a complaint.
+Q62l,"Why did you not file a grievance or formal complaint about the harassment you experienced? ...I was afraid of reprisal (e.g., having limited career advancement, being labelled a troublemaker)."
+Q62m,Why did you not file a grievance or formal complaint about the harassment you experienced? ...Someone threatened me.
+Q62n,Why did you not file a grievance or formal complaint about the harassment you experienced? ...I did not believe it would make a difference.
+Q62o,"Why did you not file a grievance or formal complaint about the harassment you experienced? ...I intend to file a grievance or a formal complaint, but I have not done so yet."
+Q62p,Why did you not file a grievance or formal complaint about the harassment you experienced? ...Other
+Q63,I am satisfied with how matters related to harassment are resolved in my department or agency.
+Q64,My department or agency works hard to create a workplace that prevents harassment.
+Q65,"Having carefully read the definition of discrimination above, have you been the victim of discrimination on the job in the past 12 months?"
+Q66a,From whom did you experience discrimination on the job? ...Co-workers
+Q66b,From whom did you experience discrimination on the job? …Individuals with authority over me
+Q66c,From whom did you experience discrimination on the job? …Individuals working for me
+Q66d,"From whom did you experience discrimination on the job? …Individuals for whom I have a custodial responsibility (e.g., inmates, offenders, patients, detainees)"
+Q66e,From whom did you experience discrimination on the job? …Individuals from other departments or agencies
+Q66f,From whom did you experience discrimination on the job? …Members of the public (individuals or organizations)
+Q66g,From whom did you experience discrimination on the job? …Other
+Q67a,Please indicate the type of discrimination you experienced. …Race
+Q67b,Please indicate the type of discrimination you experienced. …National or ethnic origin
+Q67c,Please indicate the type of discrimination you experienced. …Colour
+Q67d,Please indicate the type of discrimination you experienced. …Religion
+Q67e,Please indicate the type of discrimination you experienced. …Age
+Q67f,Please indicate the type of discrimination you experienced. …Sex
+Q67g,Please indicate the type of discrimination you experienced. …Sexual orientation
+Q67h,"Please indicate the type of discrimination you experienced. …Gender identity or expression (including gender diverse identities or expressions such as transgender, two-spirit or non-binary)"
+Q67i,Please indicate the type of discrimination you experienced. …Marital status
+Q67j,Please indicate the type of discrimination you experienced. …Family status
+Q67k,Please indicate the type of discrimination you experienced. …Genetic characteristics (including a requirement to undergo a genetic test or disclose the results of a genetic test)
+Q67l,Please indicate the type of discrimination you experienced. …Disability
+Q67m,Please indicate the type of discrimination you experienced. …Pardoned conviction or suspended record
+Q68a,What action(s) did you take to address the discrimination you experienced? ...I discussed the matter with my supervisor or a senior manager.
+Q68b,What action(s) did you take to address the discrimination you experienced? ...I discussed the matter with the person(s) from whom I experienced the discrimination.
+Q68c,What action(s) did you take to address the discrimination you experienced? ...I contacted a human resources advisor in my department or agency.
+Q68d,What action(s) did you take to address the discrimination you experienced? … I contacted my union representative.
+Q68e,What action(s) did you take to address the discrimination you experienced? …I used an informal conflict resolution process.
+Q68f,What action(s) did you take to address the discrimination you experienced? …I filed a grievance or formal complaint.
+Q68g,What action(s) did you take to address the discrimination you experienced? …I resolved the matter informally on my own.
+Q68h,What action(s) did you take to address the discrimination you experienced? … Other
+Q68i,What action(s) did you take to address the discrimination you experienced? ...I took no action.
+Q69a,Why did you not file a grievance or formal complaint about the discrimination you experienced? … The issue was resolved.
+Q69b,Why did you not file a grievance or formal complaint about the discrimination you experienced? …I did not think the incident was serious enough.
+Q69c,Why did you not file a grievance or formal complaint about the discrimination you experienced? ...The behaviour stopped.
+Q69d,Why did you not file a grievance or formal complaint about the discrimination you experienced? …The individual apologized.
+Q69e,Why did you not file a grievance or formal complaint about the discrimination you experienced? … Management intervened.
+Q69f,Why did you not file a grievance or formal complaint about the discrimination you experienced? …The individual left or changed jobs.
+Q69g,Why did you not file a grievance or formal complaint about the discrimination you experienced? …I changed jobs.
+Q69h,"Why did you not file a grievance or formal complaint about the discrimination you experienced? …I did not know what to do, where to go or whom to ask."
+Q69i,Why did you not file a grievance or formal complaint about the discrimination you experienced? …I was too distraught.
+Q69j,"Why did you not file a grievance or formal complaint about the discrimination you experienced? …I had concerns about the formal complaint process (e.g., confidentiality, how long it would take)."
+Q69k,Why did you not file a grievance or formal complaint about the discrimination you experienced? …I was advised against filing a complaint.
+Q69l,"Why did you not file a grievance or formal complaint about the discrimination you experienced? ...I was afraid of reprisal (e.g., having limited career advancement, being labelled a troublemaker)."
+Q69m,Why did you not file a grievance or formal complaint about the discrimination you experienced? ...Someone threatened me.
+Q69n,Why did you not file a grievance or formal complaint about the discrimination you experienced? ...I did not believe it would make a difference.
+Q69o,"Why did you not file a grievance or formal complaint about the discrimination you experienced? …I intend to file a grievance or a formal complaint, but I have not done so yet."
+Q69p,Why did you not file a grievance or formal complaint about the discrimination you experienced? ...Other
+Q70,I am satisfied with how matters related to discrimination are resolved in my department or agency.
+Q71,My department or agency works hard to create a workplace that prevents discrimination.
+Q72,I am satisfied with how concerns or complaints about racism in the workplace are resolved in my department or agency.
+Q73a,"Overall, to what extent do the following factors cause you work-related stress? Pay or other compensation-related issues"
+Q73b,"Overall, to what extent do the following factors cause you work-related stress? Heavy workload"
+Q73c,"Overall, to what extent do the following factors cause you work-related stress? Unreasonable deadlines"
+Q73d,"Overall, to what extent do the following factors cause you work-related stress? Not enough employees to do the work"
+Q73e,"Overall, to what extent do the following factors cause you work-related stress? Overtime or long work hours"
+Q73f,"Overall, to what extent do the following factors cause you work-related stress? Balancing work and personal life"
+Q73g,"Overall, to what extent do the following factors cause you work-related stress? Lack of control or input in decision-making"
+Q73h,"Overall, to what extent do the following factors cause you work-related stress? Competing or constantly changing priorities"
+Q73i,"Overall, to what extent do the following factors cause you work-related stress? Lack of clear expectations"
+Q73j,"Overall, to what extent do the following factors cause you work-related stress? Lack of recognition"
+Q73k,"Overall, to what extent do the following factors cause you work-related stress? Feeling disconnected from colleagues"
+Q73l,"Overall, to what extent do the following factors cause you work-related stress? Information overload"
+Q73m,"Overall, to what extent do the following factors cause you work-related stress? Physical work environment"
+Q73n,"Overall, to what extent do the following factors cause you work-related stress? Difficulty accessing my work tools or network (e.g., work email, work device, ergonomic equipment)"
+Q73o,"Overall, to what extent do the following factors cause you work-related stress? Accessibility issues"
+Q73p,"Overall, to what extent do the following factors cause you work-related stress? Accommodation issues"
+Q73q,"Overall, to what extent do the following factors cause you work-related stress? Harassment or discrimination"
+Q73r,"Overall, to what extent do the following factors cause you work-related stress? Issues with my co-worker(s)"
+Q73s,"Overall, to what extent do the following factors cause you work-related stress? Issues with individual(s) with authority over me"
+Q73t,"Overall, to what extent do the following factors cause you work-related stress? Issues with individual(s) working for me"
+Q73u,"Overall, to what extent do the following factors cause you work-related stress? Issues with other individual(s) (e.g., members of the public, individuals from other departments or agencies)"
+Q73v,"Overall, to what extent do the following factors cause you work-related stress? Lack of job security"
+Q73w,"Overall, to what extent do the following factors cause you work-related stress? Personal issues"
+Q74,"Overall, my level of work-related stress is..."
+Q75,"After my workday, I feel emotionally drained."
+Q76,My department or agency does a good job of raising awareness of mental health in the workplace.
+Q77,"In general, how is your mental health?"
+Q78,My immediate supervisor supports my mental health and well-being.
+Q79,I would feel comfortable sharing concerns with my immediate supervisor about my mental health.
+Q80,I would feel comfortable sharing concerns with my immediate supervisor about my physical health and safety.
+Q81,I would describe my workplace as being psychologically healthy.
+Q83,I am equipped to support employees in my work unit who are experiencing mental health issues.
+Q84,"Having carefully read the definition of duty to accommodate, have you requested workplace accommodation measures in the last two years?"
+Q85,Were the requests for workplace accommodation measures related to a disability?
+Q86,Were any workplace accommodation measures implemented?
+Q87,I am satisfied with the workplace accommodation measures that were implemented.
+Q88,I would feel comfortable requesting workplace accommodation measures from my immediate supervisor.
+Q89,"In the last 12 months, has your pay or other compensation been affected by issues with the Phoenix pay system?"
+Q90,Have all your pay or other compensation issues been resolved?
+Q91,"I am satisfied with the support (e.g., regular information, follow-up, making enquiries on my behalf, offering emergency or priority pay) I received from my department or agency to help resolve my pay or other compensation issues."
+Q92,I am satisfied with the support I received from the Pay Centre to help resolve my pay or other compensation issues.
+Q93,"To what extent have issues with the Phoenix pay system affected your decision to seek or accept another position (e.g., deployment, promotion, secondment, assignment, acting assignment) within your department or agency or the federal public service?"
